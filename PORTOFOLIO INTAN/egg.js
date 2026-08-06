@@ -3,10 +3,10 @@ const message = document.getElementById("message");
 const scoreText = document.getElementById("score");
 const livesText = document.getElementById("lives");
 
-const catchSound = new Audio("../assets/sounds/catch.mp3");
-const missionCompleteSound = new Audio("../assets/sounds/missioncomplete.mp3");
-const bgm = new Audio("../assets/sounds/bgm.mp3");
-const gameOverSound = new Audio("../assets/sounds/gameover.mp3");
+const catchSound = new Audio("catch.mp3");
+const missionCompleteSound = new Audio("missioncomplete.mp3");
+const bgm = new Audio("bgm.mp3");
+const gameOverSound = new Audio("gameover.mp3");
 bgm.loop = true;
 bgm.volume = 0.3;
 
@@ -250,7 +250,7 @@ bgm.play();
 // Buka Portfolio
 portfolioBtn.onclick = () => {
 
-    window.location.href = "../index.html";
+    window.location.href = "index.html";
 
 };
 

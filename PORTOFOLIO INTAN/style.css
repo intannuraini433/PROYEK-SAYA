@@ -309,7 +309,7 @@ nav a{color:#fff;text-decoration:none;}
     width:150px;
     height:120px;
 
-    background-image:url("../images/basket.png");
+    background-image:url("basket.png");
     background-size:contain;
     background-repeat:no-repeat;
     background-position:center;
@@ -325,7 +325,7 @@ nav a{color:#fff;text-decoration:none;}
     width:65px;
     height:80px;
 
-    background-image:url("../images/egg.png");
+    background-image:url("egg.png");
     background-size:contain;
     background-repeat:no-repeat;
     background-position:center;
